@@ -61,4 +61,6 @@ The pipeline follows an **ELT (Extract, Load, Transform)** pattern:
 The dashboard allows users to select a specific Batch ID and visualize the stability of pH and Temperature against quality thresholds.
 
 ---
+
 *Project created for educational purposes / Portfolio.*
+<img width="1687" height="848" alt="image" src="https://github.com/user-attachments/assets/3e3c40c0-88b4-4ac9-bac4-fe204d9fe16c" />
